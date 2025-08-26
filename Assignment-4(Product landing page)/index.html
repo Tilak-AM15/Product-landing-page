@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Vault of Codes</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#stats">Stats</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <button id="themeToggle" class="theme-toggle">🌙</button>
+        <section class="hero">
+            <div class="hero-content">
+                <h1><span class="glow">Experience the Future</span> <br> With Our Revolutionary Product</h1>
+                <p>Unleash possibilities with breakthrough features, seamless usability, and breathtaking design. It’s
+                    time to level up your workflow!</p>
+                <a href="#pricing" class="cta-btn">Get Started</a>
+            </div>
+            <div class="hero-img-container">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80"
+                    alt="Product" class="hero-img parallax-img">
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <!-- Features -->
+        <section id="features" class="features-section">
+            <h2>Features</h2>
+            <div class="features">
+                <div class="feature-card reveal">
+                    <i class="fa fa-bolt"></i>
+                    <h3>Fast Performance</h3>
+                    <p>Lightning-fast processing for seamless user experience. Built for speed, optimized for results.
+                    </p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fa fa-shield"></i>
+                    <h3>Secure</h3>
+                    <p>Enterprise-grade security and privacy, ensuring your data is always protected.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fa fa-cogs"></i>
+                    <h3>Customizable</h3>
+                    <p>Personalize the product with themes, plugins, and flexible settings.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <i class="fa fa-cloud"></i>
+                    <h3>Cloud Sync</h3>
+                    <p>Access your work anywhere, anytime, with real-time cloud synchronization.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section id="stats" class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <span class="stat-number" data-target="25000">0</span>
+                    <span class="stat-label">Active Users</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="99.9">0</span>
+                    <span class="stat-label">Uptime (%)</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="150">0</span>
+                    <span class="stat-label">Countries Served</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number" data-target="120">0</span>
+                    <span class="stat-label">Integrations</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="about-section">
+            <h2>About Us</h2>
+            <p>
+                We are a passionate team dedicated to building products that make a difference. Our product is designed
+                with the user in mind, focusing on simplicity, efficiency, and innovation to empower you every step of
+                the way.
+            </p>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials-section">
+            <h2>What Our Users Say</h2>
+            <div class="testimonial-carousel" id="testimonialCarousel">
+                <button class="carousel-btn carousel-prev" id="carouselPrev">&#10094;</button>
+                <div class="testimonial-slide active">
+                    <p>"This product changed the way I work—productivity up, stress down. Highly recommended!"</p>
+                    <div class="testimonial-user">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User" />
+                        <span>Alex P.</span>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p>"The customizations and integrations blew my mind. Setup was effortless."</p>
+                    <div class="testimonial-user">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" />
+                        <span>Linda W.</span>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <p>"Exceptional support and reliability. I can't imagine my workflow without it now."</p>
+                    <div class="testimonial-user">
+                        <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="User" />
+                        <span>Michael T.</span>
+                    </div>
+                </div>
+                <button class="carousel-btn carousel-next" id="carouselNext">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">How do I get started?<span class="faq-arrow">&#9660;</span></button>
+                    <div class="faq-answer">Simply click “Get Started”, choose your plan, and follow the onboarding
+                        guide. No credit card required for trial.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is my data safe?<span class="faq-arrow">&#9660;</span></button>
+                    <div class="faq-answer">Absolutely. We use industry-leading security protocols and never share your
+                        data.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Can I upgrade or downgrade plans?<span
+                            class="faq-arrow">&#9660;</span></button>
+                    <div class="faq-answer">Yes, you can change your plan at any time from your dashboard. No hidden
+                        fees!</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you offer customer support?<span
+                            class="faq-arrow">&#9660;</span></button>
+                    <div class="faq-answer">Our support team is available 24/7 via chat and email to help you with
+                        anything you need.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" class="pricing-section">
+            <h2>Pricing</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Basic</h3>
+                    <p class="price">$9<span>/mo</span></p>
+                    <ul>
+                        <li>Essential features</li>
+                        <li>Email support</li>
+                        <li>Single user</li>
+                    </ul>
+                    <button class="btn-select">Select</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="badge">Popular</div>
+                    <h3>Pro</h3>
+                    <p class="price">$19<span>/mo</span></p>
+                    <ul>
+                        <li>All basic features</li>
+                        <li>Priority support</li>
+                        <li>Up to 5 users</li>
+                    </ul>
+                    <button class="btn-select">Select</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <p class="price">$49<span>/mo</span></p>
+                    <ul>
+                        <li>All Pro features</li>
+                        <li>Dedicated manager</li>
+                        <li>Unlimited users</li>
+                    </ul>
+                    <button class="btn-select">Select</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <div class="newsletter-container">
+                <h2>Subscribe for Updates</h2>
+                <form id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p id="newsletterMsg"></p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section">
+            <h2>Contact Us</h2>
+            <form id="contactForm">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+                <p id="formMsg"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Vault of Codes. All rights reserved.</p>
+    </footer>
+    <!-- Theme Toggle Button -->
+    
+    
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top">↑</button>
+
+    <script src="https://kit.fontawesome.com/3f94a6e6e9.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
